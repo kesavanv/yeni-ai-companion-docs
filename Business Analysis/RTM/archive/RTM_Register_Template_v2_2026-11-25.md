@@ -1,0 +1,99 @@
+# Requirements and traceability register (blank template)
+
+Copy this file for a new project, fill Project and Document control, then follow the current RTM_Handbook.
+
+## Document control
+
+| Field | Value |
+| --- | --- |
+| Document | Requirements and traceability register (blank template) |
+| Document ID | YENI-BA-RTM-TPL |
+| Version | v2 |
+| Date | 2026-11-25 |
+| Status | Draft for review |
+| Prepared by | Claude Code |
+| Requested by | Mayilz |
+| Approved by | Pending |
+| Previous version | archive/RTM_Register_v1_2026-11-25.md |
+
+## Version history
+
+| Version | Date | Prepared by | Summary of change | Baseline commit |
+| --- | --- | --- | --- | --- |
+| v2 | 2026-11-25 | Claude Code | Blank template matching the v2 register structure. |  |
+
+## What changed in this version
+
+| Area | Change |
+| --- | --- |
+| Structure | Same sections and columns as the v2 register, with no data. |
+
+## Project
+
+| Project | Dataset | Template version | Baseline | Review scope |
+| --- | --- | --- | --- | --- |
+
+## Sources
+
+| Source ID | File | Provided by | Role in register | Fingerprint |
+| --- | --- | --- | --- | --- |
+
+## Decisions and questions
+
+| Item ID | Affected ID | Question or change | Owner | State | Decision or next action | Evidence or date |
+| --- | --- | --- | --- | --- | --- | --- |
+
+## Business needs
+
+| BRD ID | Client ID | One-liner | Description | Provided by | Provided on | Source file and version | Source locator | Source wording | State |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Use-case coverage
+
+| Use case | Step | Need | Status in source or analyst view | Covered by | Note |
+| --- | --- | --- | --- | --- | --- |
+
+## Features
+
+| Feature ID | One-liner | Description | Owner |
+| --- | --- | --- | --- |
+
+## Requirements
+
+| Requirement ID | Type | One-liner | Description | Acceptance criterion | Basis | Provided by | Priority | Slice | Approval state | Delivery status | Recommended action |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Stories
+
+| Story ID | Title | Description | Acceptance criteria | State |
+| --- | --- | --- | --- | --- |
+
+## Work items
+
+| Work ID | Kind | Parent work ID | Title | Description | Owner | State |
+| --- | --- | --- | --- | --- | --- | --- |
+
+## Test cases
+
+| Test ID | Title | Description | Preconditions and data | Steps | Expected outcome |
+| --- | --- | --- | --- | --- | --- |
+
+## Trace links
+
+| From ID | Relationship | To ID |
+| --- | --- | --- |
+
+## Test runs
+
+| Run ID | Test ID | Executed at UTC | Build | Environment | Actual outcome | Result | Evidence ref | Defect ref |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Traceability matrix
+
+| BRD ID | Provided by | Feature ID | Requirement ID | Requirement summary | Delivery status | Story IDs | Task IDs | Subtask IDs | Test ID | Test description | Expected outcome | In-scope run | Result in scope | Gap or follow-up |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Coverage summary
+
+| Measure | Provided by | Count |
+| --- | --- | --- |
