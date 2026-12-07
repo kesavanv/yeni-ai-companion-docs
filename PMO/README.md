@@ -52,7 +52,7 @@ Docs/PMO/
 6. **Sync**: `/pmo-sync` compares the whole repository (Business Analysis, `Docs/`, code, pull requests) with the PMO files and shows a proposed diff. After approval it applies it as a new version, with a change history in each changed file, `CHANGELOG.md` and a copy of the previous file in `archive/`. `/pmo-sync report only` changes nothing.
 7. **Plan**: `/pmo-plan <mode>` (`intake`, `build-plan`, `wbs`, `estimate`, `roadmap`, `sprint`, `weekly`, `daily`, `replan`, `all`) builds the delivery plan from the inputs you give: phases with exit gates, WBS, three-point estimates with a visible buffer and P50/P80 dates, roadmap, and sprint, weekly and daily plans. Files go in `plans/` as new versions, the previous copy in `archive/`. Register changes are proposed as a diff for your approval.
 
-The skills are in `.claude/skills/`. They work to the expert standard in `.claude/skills/pmo-sync/EXPERT_STANDARD.md`: Product Management Consultant level, covering product, program, project, delivery, scrum and management consulting roles.
+The skills are personal skills in `~/.claude/skills/`, not in this repository. They work to the expert standard in `~/.claude/skills/pmo-sync/EXPERT_STANDARD.md`: Product Management Consultant level, covering product, program, project, delivery, scrum and management consulting roles.
 
 ## Register conventions
 
@@ -79,6 +79,7 @@ Newest first. Earlier entries are kept.
 
 | Version | Date | Change | Instruction (who, when) |
 | --- | --- | --- | --- |
+| v3 | 2026-12-07 | Corrected where the PMO skills live. | "Apply all" (Mayilz, 2026-12-07) |
 | v1 (edit, not a sync) | 2026-12-02 | Added `/pmo-plan` to the workflow and the `plans/` folder to the layout. | "Yes, add it" (Mayilz, 2026-12-02) |
 | v1 (edit, not a sync) | 2026-11-27 | Added the expert standard line under the workflow. | "The expertise should be more of a Product Management Consultant level" (Mayilz, 2026-11-27) |
 | v1 | 2026-11-26 | Added the `M_` folder rule, the Business Analysis row and the `/pmo-sync` layout and workflow lines. | "So gohead and update the relavent files in the PMO folder" (Mayilz, 2026-11-26) |
