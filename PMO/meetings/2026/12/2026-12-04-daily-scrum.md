@@ -12,6 +12,7 @@ Written about 09:45 IST, so the window ends then. Sessions are from this compute
 ## Kesavan
 **Done**
 - No new handoff update; the 10:01 push on 3 December holds what the last note already reported.
+- Design (Book Pilot-v3, date of work to confirm): added library store screens (5), guided sessions (a hub and 8 sessions) and a "My balance web" prototype, compared with Book Pilot.
 
 **Plan** (open next steps from `HANDOFF.md`)
 - Build the activities step (A6, `kb activities`), designing it first if no approved design exists.
