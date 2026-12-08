@@ -2,7 +2,7 @@
  {
   "slug": "08e7ac71-dec4-400e-8986-c9a36951bb75",
   "title": "Book Pilot-v3",
-  "read": "2026-12-07",
+  "read": "2026-12-08",
   "screens": [
    "BalanceStates",
    "BalanceWeb",
@@ -75,7 +75,7 @@
  {
   "slug": "a22cc29d-dfc2-4fb1-a745-0f3f12834db8",
   "title": "Book Pilot",
-  "read": "2026-12-07",
+  "read": "2026-12-08",
   "screens": [
    "BottomNav",
    "Coach-Chat",
@@ -126,7 +126,7 @@
  {
   "slug": "21efa710-ab6c-43d5-8149-c0b591fdfbe1",
   "title": "Yeni pilot app screens",
-  "read": "2026-12-07",
+  "read": "2026-12-08",
   "screens": [
    "AddPrescription",
    "Chat",
