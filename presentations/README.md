@@ -12,18 +12,20 @@ The presentation system for YENI. Three instruction layers are kept apart so a c
 
 | Event | Status | Start here |
 | --- | --- | --- |
-| Ecosystem Connect | DRAFT (2026-12-09) | [`events/ecosystem-connect/DECK_BRIEF.md`](events/ecosystem-connect/DECK_BRIEF.md) |
+| Ignite Innovation 2026, Chennai, 13 Dec (folder `ecosystem-connect`) | DRAFT v2 (2026-12-10): 4-slide, 3-minute pitch built; blocking items in `QA_REPORT.md` | [`events/ecosystem-connect/DECK_BRIEF.md`](events/ecosystem-connect/DECK_BRIEF.md) |
 
 Each event folder has `DECK_BRIEF.md`, `EVIDENCE_REGISTER.md`, `STORYBOARD.md`, `QA_REPORT.md`, `source/` (generation code and theme) and `output/` (PPTX, PDFs, leave-behind).
 
-## Ecosystem Connect deliverables (`events/ecosystem-connect/output/`)
+## Ignite Innovation 2026 deliverables (`events/ecosystem-connect/output/`)
 
 | File | What |
 | --- | --- |
-| `YENI_Ecosystem_Connect_Deck.pptx` | Editable presenter deck: 10 core slides with speaker notes, plus 5 appendix slides |
-| `YENI_Ecosystem_Connect_Deck.pdf` | PDF export of the deck, made by PowerPoint |
-| `YENI_Ecosystem_Connect_LeaveBehind.pdf` | Two-page leave-behind, readable without a presenter |
-| `YENI_Ecosystem_Connect_LeaveBehind.md` | Editable Markdown source of the leave-behind |
+| `YENI_Ignite_Innovation_2026_Deck.pptx` | Editable presenter deck: 4 slides, the spoken script in the speaker notes |
+| `YENI_Ignite_Innovation_2026_Deck.pdf` | PDF export of the deck, made by PowerPoint (bring it as a backup: fonts are embedded) |
+| `YENI_Ignite_Innovation_2026_LeaveBehind.pdf` | Two-page leave-behind, readable without a presenter |
+| `YENI_Ignite_Innovation_2026_LeaveBehind.md` | Editable Markdown source of the leave-behind |
+
+The v1 deck (10 core and 5 appendix slides, for an assumed 20-minute talk) was removed on 2026-12-10. It is in the docs repository's history (commit `aca63a1`).
 | `render/` | Slide PNGs used for visual checks (not deliverables) |
 
 ## Rebuild
@@ -37,7 +39,7 @@ python presentations/events/ecosystem-connect/source/build_all.py
 
 `export_deck.ps1` is run with a process-only execution-policy bypass because script execution is disabled by default on Windows. It only drives PowerPoint through COM.
 
-Colours, font and sizes live in `events/ecosystem-connect/source/theme.py`. To use the brand font, install Mukta and set `FONT = "Mukta"`, then rebuild and re-check overflow (Mukta is wider than Calibri).
+Colours, font, sizes, the event name, the DRAFT tag and the slide 2 screenshot path live in `events/ecosystem-connect/source/theme.py`. To replace the slide 2 illustration with a real screenshot, save it as `assets/app-chat-screenshot.png`, set `SCREENSHOT_LABEL`, and rebuild. To use the brand font, install Mukta and set `FONT = "Mukta"`, then rebuild and re-check overflow (Mukta is wider than Calibri).
 
 ## Starting a new event
 
@@ -47,6 +49,6 @@ Colours, font and sizes live in `events/ecosystem-connect/source/theme.py`. To u
 
 ## Handling notes
 
-- Nothing here has been committed, pushed or sent. Review before any external use.
+- v1 is in commit `aca63a1`, v2 in the commit after it. Nothing in v2 has been pushed or sent. Review before any external use.
 - Never put book text, partner or reviewer identities, test user IDs, keys or internal setup details in a deck (rulebook rule 25).
 - This folder lives in the docs repository (`yeni-ai-companion-docs`) only. Keep nothing from it in the code repository.

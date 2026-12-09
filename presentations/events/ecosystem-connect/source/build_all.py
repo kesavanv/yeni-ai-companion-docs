@@ -1,4 +1,4 @@
-"""Rebuild every Ecosystem Connect deliverable. Windows with desktop PowerPoint and Microsoft Edge.
+"""Rebuild every deliverable for this event. Windows with desktop PowerPoint and Microsoft Edge.
 
     pip install python-pptx pillow
     python build_all.py

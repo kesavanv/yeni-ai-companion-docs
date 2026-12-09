@@ -6,7 +6,7 @@ import hashlib, re
 import theme as T
 
 HERE = Path(__file__).resolve().parent
-prs = Presentation(str(HERE.parent / "output" / "YENI_Ecosystem_Connect_Deck.pptx"))
+prs = Presentation(str(HERE.parent / "output" / "YENI_Ignite_Innovation_2026_Deck.pptx"))
 
 def lum(h):
     c=[int(h[i:i+2],16)/255 for i in (0,2,4)]

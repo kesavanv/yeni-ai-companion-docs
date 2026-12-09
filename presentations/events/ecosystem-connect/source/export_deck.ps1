@@ -1,11 +1,11 @@
 # Export the PPTX to PDF and per-slide PNGs using desktop PowerPoint (COM).
 # Usage: powershell -File export_deck.ps1
-# Output: ../output/YENI_Ecosystem_Connect_Deck.pdf and ../output/render/slide-NN.png
+# Output: ../output/YENI_Ignite_Innovation_2026_Deck.pdf and ../output/render/slide-NN.png
 $ErrorActionPreference = "Stop"
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $out = Join-Path (Split-Path -Parent $here) "output"
-$pptx = Join-Path $out "YENI_Ecosystem_Connect_Deck.pptx"
-$pdf = Join-Path $out "YENI_Ecosystem_Connect_Deck.pdf"
+$pptx = Join-Path $out "YENI_Ignite_Innovation_2026_Deck.pptx"
+$pdf = Join-Path $out "YENI_Ignite_Innovation_2026_Deck.pdf"
 $render = Join-Path $out "render"
 New-Item -ItemType Directory -Force $render | Out-Null
 Get-ChildItem $render -Filter *.png | Remove-Item -Force

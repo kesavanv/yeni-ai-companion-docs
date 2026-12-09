@@ -1,38 +1,61 @@
-# Storyboard: Ecosystem Connect
+# Storyboard v2: Ignite Innovation 2026 (3-minute pitch)
 
-The titles below are the exact slide titles. Read alone they tell the story (the 30-second title test).
+v2, 2026-12-10. Replaces the v1 storyboard (10 core and 5 appendix slides for an assumed 20-minute talk). Brief: `DECK_BRIEF.md` v2. Rules: rulebook v1.1, rules 43 to 51.
 
-| # | Action title | Audience question answered | Main takeaway | Evidence IDs | Visual / layout | Speaker-note intent | Time |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Yeni: an AI habit coach for small daily wellness habits | What is this, and why am I here? | One-line product, one-line ask | E01 | Title: logo, one-line product, ask | Open plainly, say the stage (prototype), say what you want from the room | 0:30 |
-| 2 | Yeni works as a prototype; it needs real-world evidence | What is the whole story in one slide? | Built and tested on synthetic data; no real users; we ask for help | E02, E05 | Summary: three cards (what, where, ask) | Preview all three claims and the ask | 1:30 |
-| 3 | Our starting belief: the gap is follow-through, not advice | Which problem, for whom? | A hypothesis about working adults, untested with users | E10, E11 | Key statement plus hypothesis tag and who | Be explicit it is a belief; invite challenge early | 1:30 |
-| 4 | Code decides when to speak; AI only writes the words | How would it address the problem? | A safe coach: safety first, plan changes only on user accept, nudges by rules | E07, E08, E18 | Workflow: chat path and nudge path | Walk one example day; stress "AI never writes state" | 2:00 |
-| 5 | Today: a prototype that runs end to end, for developers only | What exists right now? | Built and tested vs prototype vs planned, kept visibly separate | E02, E06, E14 | Status board, three columns | Be exact; offer the live demo | 1:30 |
-| 6 | Five built-in limits keep the AI from acting alone | Who is responsible when health is involved? | Limits are designed in; human review of wording is still to do (0 of 53) | E08, E09, E15 | Numbered rows plus a "still to do" band | Show human responsibility and escalation; admit the review gap | 1:30 |
-| 7 | We have tested the system, not yet the idea | What have you learned, what is unproven? | Tested vs believed vs not done | E03, E05, E09, E13 | Three columns: tested, believed, not done | Separate system checks from user evidence | 1:30 |
-| 8 | Next is a small partner-led pilot; who pays is still open | How would it reach people, and what is the logic? | Pilot path with gates; user, channel, payer and reviewer kept distinct | E10, E12, E13, E17, E23 | Milestone timeline plus roles strip | Name the gates; admit pricing is untested | 1:30 |
-| 9 | A small team built it; four expert roles are missing | Who is behind it, what is next? | Team (to confirm) and the experts needed for the next milestone | E19, E20 | Two panels: team, missing roles | Keep it brief; link to the ask | 1:00 |
-| 10 | Help us test three assumptions and meet the right people | What do you want from us? | Three questions and four introductions | E11, E13, E20 | Three question cards, introductions strip, contact | Read the questions; leave the slide up in discussion | 2:30 |
-| A1 | Appendix: evidence behind each claim | Can I check your claims? | Register summary with status | E01 to E23 | Table | Reference only | n/a |
-| A2 | Appendix: how the system is built | Is it technically credible? | Modular monolith, one API, one database | E22, E21 | Layered diagram | Reference only | n/a |
-| A3 | Appendix: safety checks and release gates | How is safety enforced? | Safety order, three automated gates, human gates not met | E08, E23, E09 | Flow plus gate table | Reference only | n/a |
-| A4 | Appendix: scope limits and open decisions | What is decided, what is open? | Decisions with status | E10, E13, E14, E17 | Table | Reference only | n/a |
-| A5 | Appendix: questions we expect and honest answers | What will they ask? | Prepared, evidence-based answers | various | Table | Reference only | n/a |
+Defaults applied (approved by the team on 2026-12-10): the ask is three introductions, with pre-seed after the pilot and no amount (D1); 4 core slides (D2); one product visual, no live demo (D3). Presenter and contact (D4) are still to confirm.
 
-Core total: 15:00.
+## Slides
 
-## Title-only test (self-check, 2026-12-09)
+| # | Action title | Audience question answered | Visual | Evidence | Time |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Most of us know what to do. We just don't keep doing it. | Why should I care? | Big statement, one-line pitch, "our belief" tag | E01, E11 | 0:00 to 0:35 |
+| 2 | Yeni suggests one small step. You decide. | What does it actually do? | Phone with the coaching moment, three steps beside it | E06, E07, E18, E25 | 0:35 to 1:15 |
+| 3 | Code decides. AI only writes the words. | What is hard about this, and does it work? | Pipeline with CODE / AI / YOU labels, three proof numbers, one source line | E03, E07, E08, E16 | 1:15 to 2:05 |
+| 4 | Built and tested. Next: a pilot with 10 to 20 people. | Where are you, and what do you want from me? | Stage strip (built, next, then), ask box, contact line | E02, E05, E06, E09, E10, E20 | 2:05 to 3:00 |
 
-"Yeni: an AI habit coach for small daily wellness habits. Yeni works as a prototype; it needs real-world evidence. Our starting belief: the gap is follow-through, not advice. Code decides when to speak; AI only writes the words. Today: a prototype that runs end to end, for developers only. Five built-in limits keep the AI from acting alone. We have tested the system, not yet the idea. Next is a small partner-led pilot; who pays is still open. A small team built it; four expert roles are missing. Help us test three assumptions and meet the right people."
+Title-only test (author only, not tested on a real listener, rule 29): "Most of us know what to do. We just don't keep doing it. Yeni suggests one small step. You decide. Code decides. AI only writes the words. Built and tested. Next: a pilot with 10 to 20 people." It reads as one story: problem, product, the different part, stage and ask.
 
-This reads as a coherent story. It was read by the author only; no outside listener has been tested.
+## Spoken script (the speaker notes carry the same text)
 
-## Customer, user, buyer, payer (kept distinct on slide 8)
+About 130 words per minute (rule 48). Words in [brackets] are stage directions.
+
+**Slide 1 (about 70 words).** [Raise your own hand.] Raise your hand if you started a healthy habit this year and dropped it within a month. Most of us know what to do: sleep earlier, walk more. The hard part is keeping it going on a busy Tuesday. That is our belief, and our pilot will test it. Yeni is an AI coach that helps working adults keep one small daily habit going.
+
+**Slide 2 (about 85 words).** Here is how it works. Priya, a software engineer, tells Yeni she wants to sleep better. Yeni does not lecture her. It suggests one small step: phone charging outside the bedroom by 10:30, for five nights. Nothing changes until she taps Accept. Then, the next evening, one short nudge. And if it is late at night, or she has just been chatting, Yeni stays silent. Silence is a decision it makes on purpose.
+
+**Slide 3 (about 105 words).** In a plain chatbot, the model decides everything. For personal health habits we wanted more care, so in Yeni, code decides and the AI only writes the words. Every message goes through a safety check first. If someone is in crisis, coaching stops and they are shown crisis help. The AI can propose a change, but it cannot save anything: rules check it, and the user accepts it. We test this hard. 135 of 135 crisis test cases went to the crisis path. In 51 test chats full of sensitive details, it remembered nothing it should not. These are our own synthetic tests, not real users.
+
+**Slide 4 (about 90 words).** Where are we? The engine is built and tested, and we have an Android prototype. We have no real users yet; that is the next step. With one wellness partner, we want to run a pilot with 10 to 20 working adults, after a clinician reviews our safety wording. With pilot results, we will open pre-seed conversations. Today we are asking for three introductions: a wellness partner, an incubator and a clinical advisor. I am [name]. Please find me after the session. Thank you.
+
+Total: about 330 words (counted from the speaker notes), about 2:30 at 130 words a minute. That leaves about 30 seconds for pauses and the hand-raise (rule 48: finish at 90 to 95 percent of the slot).
+
+**If the slot is cut to 2 minutes:** drop slide 2 and say one line on slide 1 instead: "It suggests one small step, and nothing changes until you accept."
+
+## Notes on the wording
+
+- "Priya" is an illustrative persona, not a user (E25). Say "for example" if asked.
+- "Zero rows left after erase" is on slide 3 but not in the spoken script, to save time. It is true in the team's automated tests (E16).
+- Slide 2 shows a labelled illustration until a real screenshot is added (rule 35). To add one: save a phone screenshot of the chat screen (synthetic user only) as `presentations/assets/app-chat-screenshot.png`, set `SCREENSHOT_LABEL` in `source/theme.py` to the build and date, and rebuild.
+- "0 of 53 reviewed", the evidence IDs and the architecture stay off the slides (rules 17 and 47). They are in the leave-behind and the answers below.
+
+## Hard questions: 20-second answers (rule 49)
+
+| Question | Answer (only what the register supports) |
+| --- | --- |
+| Why not just use ChatGPT? | A general chatbot decides everything inside the model. Ours puts rules in charge: a safety check first, rules decide when to speak, the user accepts every change, and memory is short facts you can see and delete. We have not benchmarked ourselves against any chatbot, so we do not claim to be better; we claim to be built differently. (E07, E08, E16) |
+| Is this really deeptech? | The hard part is not the chat. It is a safety-first AI system for personal health habits, with test sets that must pass before any real user: 100% of crisis cases routed, zero memory leaks, zero rows after erase. (E03, E23) |
+| What is the market size? | We have not sized it with a sourced figure yet, so we will not quote one. Our first market is working adults in India, through one wellness partner. (E10, E13) |
+| Who pays? | Not decided. The person, the employer or the wellness partner could pay; the pilot is how we find out. (E13) |
+| Is it safe? Is it medical? | It is wellness coaching, not treatment. Diagnosis, medicines, fasting, supplements and test results are out of scope. Our safety checks pass our own tests; a clinician has not reviewed the wording yet, and that review comes before the pilot. (E09, E15) |
+| Where does the data go? | Storage is planned in Mumbai. Chat messages are processed by the AI provider in the United States, and the consent notice will say so. (E17) |
+| Do you have users or revenue? | Not yet. A developer test has run; the pilot is next. (E05) |
+| How big is the team? | [Presenter to answer from confirmed facts; E19 is not yet confirmed.] |
+
+## Customer, user, buyer, payer
 
 | Role | Who | Status |
 | --- | --- | --- |
 | End user | Working adult in India, 22 to 45 (to confirm), comfortable in English | Hypothesis |
-| Channel / customer candidate | One wellness partner who invites its members | Planned, no partner named |
+| Channel | One wellness partner who invites its members | Planned, no partner named |
 | Payer | Not decided | Unknown |
 | Reviewers | Mental-health clinician, doctor, nutritionist, data-protection counsel | Needed, none engaged on record |

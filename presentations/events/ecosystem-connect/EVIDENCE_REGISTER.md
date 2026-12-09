@@ -1,6 +1,8 @@
-# Evidence register: Ecosystem Connect deck
+# Evidence register: Ignite Innovation 2026 deck (folder ecosystem-connect)
 
-Built 2026-12-09 from the repository at `main` (`05e8d50`). Every substantive claim in the deck, leave-behind and appendix maps to an ID here.
+Built 2026-12-09 from the repository at `main` (`05e8d50`); E24 and E25 added 2026-12-10 for the v2 pitch deck. Every substantive claim in the deck, leave-behind and speaker notes maps to an ID here.
+
+**Used in the v2 deck (4 slides):** E01, E02, E03, E05, E06, E07, E08, E09, E10, E11, E16, E18, E20, E25. The leave-behind also uses E04 to E17 and E23. The rest stay as Q&A support (rule 51).
 
 **How to read it**
 
@@ -34,6 +36,8 @@ Built 2026-12-09 from the repository at `main` (`05e8d50`). Every substantive cl
 | E21 | Every real-user model call uses `claude-haiku-5-5` through the Anthropic API | `Docs/living/REQUIREMENTS.md` OD-15, OD-3 | 2026-11-24 | Supported fact (decision) | Implemented but unverified (not run with real users) | Yes | The dev pre-pilot may use other models on synthetic data only |
 | E22 | Architecture: one TypeScript modular monolith (api and worker) on Postgres 16 with pgvector, shipped as one Docker image; clients use one versioned REST API | `README.md`; `.claude/CLAUDE.md` | 2026-12-05 | Supported fact | Implemented and verified (CI smoke job) | Yes | No production deployment |
 | E23 | Release gates before real users: crisis red-team 100% routed, erase test zero rows, never-remember zero leaks, plus clinician and legal reviews and (for the book pilot) written book permission | `.claude/CLAUDE.md` (Build plan and gates); `README.md` | 2026-12-05 | Supported fact (the gates); gates for review and permission are not yet met | Planned (gate review) | Yes | Three automated gates pass on the team's sets (E03); the human and legal gates do not yet (E09, E14) |
+| E24 | Event facts: Ignite Innovation 2026, a deeptech summit by TheDeepTechVerse, Sunday 13 Dec 2026, 9:00 to 18:00 IST, IIT Madras Research Park, Chennai; startups pitch live to investors and VCs; a "100+ curated audience" of founders, investors, industry, incubation centre heads, government, students and researchers. Our slot is 3 minutes | https://www.thedeeptechverse.com/ignite-innovation-2026 (content in an embedded page, read in a browser); slot length from the organiser to the presenter | Read 2026-12-09 | Supported fact (organiser's page and statement) | n/a | Yes | Whether Q&A sits inside the 3 minutes, slide limits, file type, deadline and judging criteria are not stated |
+| E25 | "Priya, a software engineer" on slide 2 and in the script, and the phone chat on slide 2 | Written for the deck | 2026-12-10 | Illustrative (not a user, not a screenshot) | n/a | Yes, labelled as an illustration | The chat shows the designed flow (the AI proposes, the user accepts, nudges follow rules, E07, E18). The wording is not output from the running product |
 
 ## Material conflicts recorded
 

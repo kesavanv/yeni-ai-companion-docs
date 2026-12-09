@@ -12,15 +12,15 @@ import theme as T
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / "output"
 RENDER = OUT / "render"
-MD = OUT / "YENI_Ecosystem_Connect_LeaveBehind.md"
+MD = OUT / f"{T.OUT_BASE}_LeaveBehind.md"
 HTML = RENDER / "leavebehind.html"
-PDF = OUT / "YENI_Ecosystem_Connect_LeaveBehind.pdf"
+PDF = OUT / f"{T.OUT_BASE}_LeaveBehind.pdf"
 LOGO = (HERE / T.LOGO).resolve()
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
 TITLE = "Yeni: an AI habit coach for small daily wellness habits"
-SUB = ("Leave-behind for Ecosystem Connect. DRAFT, 9 Dec 2026. Prototype stage: no real users yet. "
-       "Not a fundraising document.")
+SUB = (f"Leave-behind for {T.EVENT}, IIT Madras Research Park, Chennai, 13 Dec 2026. DRAFT v2, 10 Dec 2026. "
+       "Prototype stage: no real users yet.")
 
 # Each block: ("h", text) | ("p", text) | ("ul", [items]) | ("table", [header, rows...]) | ("ask", text)
 BLOCKS = [
@@ -64,15 +64,15 @@ BLOCKS = [
     ("p", "A reviewed, permitted first pilot: 10 to 20 working adults through one wellness partner, after expert review of the "
           "safety wording, written permission for the book content, and a hosting test. Stored data is planned for Mumbai; "
           "chat messages are processed by the AI provider in the United States. [E10, E17, E23]"),
-    ("ask", "Our ask: help us test Yeni's assumptions and connect us with a wellness partner for a small pilot and with the "
-            "clinical and legal experts we still need."),
+    ("ask", "Our ask today: three introductions. A wellness partner for a small pilot, an incubator, and a clinical advisor."),
+    ("p", "We will open pre-seed conversations once we have pilot results. We are not asking for an amount today. "
+          "Later we will also need a doctor to review content, the partner's nutritionist and data-protection counsel. [E20]"),
+    ("p", "Questions we would value your view on:"),
     ("ul", [
-        "Is follow-through, not advice, the real gap for the people you serve?",
-        "What human oversight would you need before offering an AI coach to your members?",
-        "What result from 10 to 20 users would convince you, and who would pay if it worked?",
+        "Is follow-through, not advice, the real gap for the people you know?",
+        "What would you need to see before offering an AI coach to employees or members?",
+        "Who would pay if a pilot worked: the person, the employer or the wellness partner?",
     ]),
-    ("p", "Introductions we seek: a wellness partner for a small pilot; a mental-health clinician; a doctor to review content; "
-          "data-protection counsel. We are not raising funds through this document."),
     ("p", "Team: Kesavan Varatharajan (product build) and Mayilz (business analysis and planning). [Names and roles to confirm.] "
           "Contact: [presenter name and verified contact to be added before submission]."),
 ]

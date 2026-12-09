@@ -53,4 +53,17 @@ STATUS = {
 }
 
 LOGO = "../../../assets/yeni-logo.png"  # relative to source/
-STATUS_LINE = "Draft"
+
+# Small corner tag on every slide while blocking items are open (rule 42).
+# Set to "" once the QA report has no blocking items.
+STATUS_LINE = "DRAFT"
+
+# --- Event ----------------------------------------------------------
+EVENT = "Ignite Innovation 2026"
+OUT_BASE = "YENI_Ignite_Innovation_2026"   # output file name prefix
+
+# --- Product visual (slide 2) ----------------------------------------
+# If this file exists it replaces the labelled illustration (rule 35).
+# Use a phone screenshot of the chat screen with a synthetic user only.
+SCREENSHOT = "../../../assets/app-chat-screenshot.png"
+SCREENSHOT_LABEL = "Android prototype, build [add build and date], synthetic user"
