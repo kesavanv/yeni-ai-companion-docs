@@ -1,0 +1,56 @@
+"""Theme tokens for YENI presentations. Change brand values here, then rebuild.
+
+Colours come from Docs/design/canvas/ds/yeni/tokens.json (light theme).
+Sizes and spacing are presentation adaptations (see YENI_BRAND_GUIDELINES.md).
+"""
+
+# --- Font -------------------------------------------------------------
+# Brand font is Mukta. It is not installed on the build machine, so a font
+# that ships with Office is used. To switch: install Mukta, set FONT = "Mukta".
+FONT = "Calibri"
+
+# --- Colour (hex without #) ------------------------------------------
+SURFACE = "F7F8F3"
+RAISED = "FFFFFF"
+SUNKEN = "EAEEE5"
+INK = "12303D"
+INK_MUTED = "4D626C"
+LINE = "D5DCD6"
+LINE_STRONG = "7D8F96"
+PRIMARY = "05668D"
+PRIMARY_SOFT = "DCEDF3"
+ON_PRIMARY_SOFT = "044E6C"
+ON_PRIMARY = "FFFFFF"
+GROWTH = "466B1F"
+GROWTH_SOFT = "E6EFD8"
+ON_GROWTH_SOFT = "3B5C18"
+ON_GROWTH = "FFFFFF"
+
+# --- Slide geometry (inches) -----------------------------------------
+SLIDE_W = 13.333
+SLIDE_H = 7.5
+MARGIN_X = 0.6
+MARGIN_TOP = 0.45
+MARGIN_BOTTOM = 0.5
+GAP = 0.2
+GAP_GROUP = 0.35
+CONTENT_W = SLIDE_W - 2 * MARGIN_X
+
+# --- Type scale (pt) -------------------------------------------------
+TITLE = 32
+BODY = 24
+LABEL = 20          # diagram and card labels (floor 18)
+FOOTER = 12
+APPX_BODY = 16
+APPX_TABLE = 14
+
+# --- Status vocabulary (text label always accompanies colour) --------
+STATUS = {
+    "built":   {"label": "BUILT AND TESTED", "fill": GROWTH_SOFT, "ink": ON_GROWTH_SOFT, "edge": GROWTH},
+    "proto":   {"label": "PROTOTYPE",        "fill": PRIMARY_SOFT, "ink": ON_PRIMARY_SOFT, "edge": PRIMARY},
+    "planned": {"label": "PLANNED",          "fill": SUNKEN,       "ink": INK,            "edge": LINE_STRONG},
+    "hyp":     {"label": "HYPOTHESIS",       "fill": SUNKEN,       "ink": INK,            "edge": LINE_STRONG},
+}
+
+LOGO = "../../../assets/yeni-logo.png"  # relative to source/
+STATUS_LINE = "Draft"
