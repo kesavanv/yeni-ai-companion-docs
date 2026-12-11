@@ -6,7 +6,8 @@ import hashlib, re
 import theme as T
 
 HERE = Path(__file__).resolve().parent
-prs = Presentation(str(HERE.parent / "output" / "YENI_Ignite_Innovation_2026_Deck.pptx"))
+import sys
+prs = Presentation(sys.argv[1] if len(sys.argv) > 1 else str(HERE.parent / "output" / "YENI_Ignite_Innovation_2026_Deck.pptx"))
 
 def lum(h):
     c=[int(h[i:i+2],16)/255 for i in (0,2,4)]
@@ -19,6 +20,7 @@ print("== Contrast (WCAG) ==")
 for name,fg,bg in [("ink/surface",T.INK,T.SURFACE),("ink/raised",T.INK,T.RAISED),("muted/surface",T.INK_MUTED,T.SURFACE),
     ("on-primary/primary",T.ON_PRIMARY,T.PRIMARY),("on-primary-soft/primary-soft",T.ON_PRIMARY_SOFT,T.PRIMARY_SOFT),
     ("on-growth-soft/growth-soft",T.ON_GROWTH_SOFT,T.GROWTH_SOFT),("on-growth/growth",T.ON_GROWTH,T.GROWTH),
+    ("surface/ink (slide 1)",T.SURFACE,T.INK),("primary-soft/ink (slide 1)",T.PRIMARY_SOFT,T.INK),("line/ink (slide 1)",T.LINE,T.INK),
     ("ink/sunken",T.INK,T.SUNKEN),("primary/surface",T.PRIMARY,T.SURFACE),("growth/surface",T.GROWTH,T.SURFACE)]:
     print(f"{name:32s} {ratio(fg,bg):5.1f}:1")
 

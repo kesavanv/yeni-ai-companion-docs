@@ -62,8 +62,19 @@ STATUS_LINE = "DRAFT"
 EVENT = "Ignite Innovation 2026"
 OUT_BASE = "YENI_Ignite_Innovation_2026"   # output file name prefix
 
-# --- Product visual (slide 2) ----------------------------------------
+# --- Team and contact (slide 11, leave-behind) -----------------------
+# Placeholders until each person confirms their details and permission to be
+# named (rule 27, E19). One dict per person; two to four people fit slide 11.
+TEAM = [
+    {"name": "[Name]", "role": "[Role]", "experience": "[Relevant experience]", "credential": "[One key achievement or credential]"},
+    {"name": "[Name]", "role": "[Role]", "experience": "[Relevant experience]", "credential": "[One key achievement or credential]"},
+]
+CONTACT = "[Presenter name]   |   [verified email or phone]"
+
+# --- Product visual (slide 3) ----------------------------------------
 # If this file exists it replaces the labelled illustration (rule 35).
-# Use a phone screenshot of the chat screen with a synthetic user only.
-SCREENSHOT = "../../../assets/app-chat-screenshot.png"
-SCREENSHOT_LABEL = "Android prototype, build [add build and date], synthetic user"
+# SCREENSHOT_KIND: "design" for a design-canvas screen (labelled APP DESIGN),
+# "real" for a screenshot of the running app (labelled REAL SCREENSHOT).
+SCREENSHOT = "../../../assets/app-screen.png"
+SCREENSHOT_KIND = "design"
+SCREENSHOT_LABEL = "Yeni app design, Dec 2026"

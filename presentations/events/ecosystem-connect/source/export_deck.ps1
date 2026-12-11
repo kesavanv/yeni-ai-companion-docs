@@ -22,5 +22,6 @@ try {
     $pres.Close()
     Write-Output "exported $($i-1) slides"
 } finally {
-    $app.Quit()
+    # Quit only if no other presentation is open, so a deck the user has open stays open.
+    if ($app.Presentations.Count -eq 0) { $app.Quit() }
 }

@@ -18,63 +18,75 @@ PDF = OUT / f"{T.OUT_BASE}_LeaveBehind.pdf"
 LOGO = (HERE / T.LOGO).resolve()
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
-TITLE = "Yeni: an AI habit coach for small daily wellness habits"
-SUB = (f"Leave-behind for {T.EVENT}, IIT Madras Research Park, Chennai, 13 Dec 2026. DRAFT v2, 10 Dec 2026. "
-       "Prototype stage: no real users yet.")
+TITLE = "Yeni: the AI habit coach built to leave you alone"
+SUB = (f"Leave-behind for {T.EVENT}, IIT Madras Research Park, Chennai, 13 Dec 2026. DRAFT v4, 10 Dec 2026. "
+       "Prototype stage: no real users yet. Sections follow the organiser's pitch format.")
 
-# Each block: ("h", text) | ("p", text) | ("ul", [items]) | ("table", [header, rows...]) | ("ask", text)
+TEAM_LINE = "; ".join(f"{p['name']}, {p['role']}" for p in T.TEAM)
+
+# Each block: ("h", text) | ("h2", text: new page) | ("p", text) | ("ul", [items]) | ("table", [header, rows...]) | ("ask", text)
 BLOCKS = [
-    ("h", "The idea"),
-    ("p", "Yeni is a wellness coach for small daily habits such as sleep, movement and routine. It has a chat coach and a "
-          "nudge engine that decides, by rules, when a short message is worth sending and when silence is better. "
-          "It is wellness coaching, not treatment. India is the first market. [E01]"),
-    ("h", "The problem we believe in (a hypothesis, not a finding)"),
-    ("p", "Advice on sleep, movement and routine is easy to find. We believe keeping a small habit going for weeks is the "
-          "hard part for working adults in India (age 22 to 45, to confirm). We have no interviews or user data yet. [E10, E11]"),
-    ("h", "How it works"),
+    ("h", "Yeni in one line"),
+    ("p", "Most apps want more of your time. Yeni is an AI habit coach for working adults, built to leave you alone. "
+          "Sector: AI for consumer wellness, India first. It is wellness coaching, not treatment. [E01]"),
+    ("h", "The problem (our observation and belief, not research)"),
+    ("p", "People know what to do to sleep better, move more or keep a routine. Following through is the hard part. "
+          "Most apps are built to keep you on your phone, and most trackers just report a number. Little coaches you as a person "
+          "and then gets out of the way. We have no interviews or user data yet; this is the belief the pilot tests. [E11, E26]"),
+    ("h", "The solution"),
     ("ul", [
-        "Code decides when to speak. The AI only writes the words. [E07]",
-        "A safety screen runs first on every message. A crisis stops coaching, shows crisis services and pauses nudges. [E08]",
-        "The AI can only propose a plan change. Code checks it, and it applies only if the user accepts. [E07]",
-        "Memory holds short facts the user can see, edit and delete. Medicine, fasting, supplements and test results are out of scope. [E15, E16]",
+        "You set a goal. Yeni suggests one small step that fits your day. Nothing changes until you accept. [E07]",
+        "Short nudges follow rules: quiet hours, at most 3 a day, none right after a chat. Silence is a deliberate, logged decision. [E18]",
+        "For working adults in India (age 22 to 45, to confirm), offered through one wellness partner. [E10]",
     ]),
-    ("h", "Where it stands today"),
+    ("h", "Why now"),
+    ("ul", [
+        "AI can now hold a natural coaching conversation, and small, fast models make it practical every day. We put rules around them. [E21]",
+        "India's Digital Personal Data Protection Act, 2023 and its Rules are phasing in: consent and the right to erase become duties. "
+        "Yeni has both built in and tested; not legally reviewed yet. [E16, E28]",
+    ]),
+    ("h", "Technology and what makes it different"),
+    ("ul", [
+        "Code decides when to speak. The AI only writes the words. A safety screen runs first on every message; a crisis stops coaching, "
+        "shows crisis services and pauses nudges. [E07, E08]",
+        "Memory holds short facts the user can see, edit and delete. Medicine, fasting, supplements and test results are out of scope. [E15, E16]",
+        "On 5 Dec 2026 our real-model checks passed on our own synthetic sets: crisis routing 135 of 135, memory leaks 0 of 51, "
+        "erase leaves 0 rows. They show the system follows its rules, not that it helps people. [E03]",
+        "Technology readiness: TRL 4, our own estimate. IP: our own code (rules engine, safety pipeline, test sets); no patent filed. [E29]",
+    ]),
+    ("h", "Market and alternatives"),
+    ("p", "Target: working adults building wellness habits. Beachhead: India, through one wellness partner, starting with a 10 to 20 person pilot. "
+          "People use general AI chatbots, habit-tracker apps, wearables and human coaches today. We have not benchmarked against them and "
+          "do not claim to be better; Yeni is built differently (rules in charge, safety first, silence by design, erasable data). "
+          "We have no sourced market-size figure yet, so none is shown. [E10, E13, E30]"),
+    ("h2", "Current stage and traction"),
     ("table", [
         ["State", "What", "Evidence"],
-        ["Built and tested (our own automated checks, synthetic data)", "Goals and habits, safety-first chat, consent and erase, rules-based nudges, editable memory", "E02, E03"],
-        ["Prototype (developers only)", "Android app with three screens; book knowledge in chat for the builder only", "E06, E14"],
-        ["Planned", "Real-user channel with push, onboarding screening, weekly summary, India hosting, reviewed safety wording", "E09, E17"],
+        ["Built and tested (our own automated checks, synthetic data)", "Goals and habits, safety-first chat, consent and erase, rules-based nudges, editable memory; 2,000+ automated tests", "E02, E03"],
+        ["Prototype (developers only)", "Android app with three screens; expert-knowledge pipeline from one published wellness book, builder only (permission pending)", "E06, E14"],
+        ["Not yet", "Real users, pilots, LOIs, revenue. No clinician has reviewed our safety wording yet (0 of 53 tracked items)", "E05, E09"],
+        ["Funding", "No outside funding raised. Founder-funded to date", "E31"],
     ]),
-    ("h", "What the evidence does and does not show"),
+    ("h", "What's next (in order; no dates set)"),
     ("ul", [
-        "On 5 Dec 2026 our real-model checks passed on our own synthetic sets: crisis routing 135 of 135, memory leaks 0 of 51. They show the system follows its rules. They do not show it helps people. [E03]",
-        "No real user has used Yeni. No clinician or doctor has reviewed our safety wording: 0 of 53 tracked items. [E05, E09]",
-        "Test counts and results are the team's records and were not re-run for this document.",
+        "Clinician and legal review of the safety wording, then a developer pre-pilot. [E09, E23]",
+        "A pilot with 10 to 20 working adults through one wellness partner, with stored data planned for Mumbai (chat messages are processed "
+        "by the AI provider in the United States). [E10, E17]",
+        "Decide who pays from what the pilot shows. [E13]",
+        "Vision, not built: experts share routines and Yeni designs one around each person; later, a companion device. [E14, E26]",
     ]),
-    ("h2", "Business logic to test (open)"),
-    ("table", [
-        ["Role", "Who", "Status"],
-        ["End user", "Working adult", "Hypothesis"],
-        ["Channel", "One wellness partner offering Yeni to its members", "Planned, none signed"],
-        ["Payer", "Not decided; subscription, freemium and paid coaching are untested", "Unknown"],
-        ["Reviewers", "Mental-health clinician, doctor, nutritionist, data-protection counsel", "Needed, none engaged"],
-    ]),
-    ("p", "No pricing, market-size or competitor analysis exists yet, so none is shown. [E13]"),
-    ("h", "Next milestone"),
-    ("p", "A reviewed, permitted first pilot: 10 to 20 working adults through one wellness partner, after expert review of the "
-          "safety wording, written permission for the book content, and a hosting test. Stored data is planned for Mumbai; "
-          "chat messages are processed by the AI provider in the United States. [E10, E17, E23]"),
-    ("ask", "Our ask today: three introductions. A wellness partner for a small pilot, an incubator, and a clinical advisor."),
-    ("p", "We will open pre-seed conversations once we have pilot results. We are not asking for an amount today. "
-          "Later we will also need a doctor to review content, the partner's nutritionist and data-protection counsel. [E20]"),
+    ("h", "Financials"),
+    ("p", "Pre-revenue. No projection is shown because there is no pricing or cost data yet. The pilot tests who pays (the person, the employer "
+          "or the wellness partner) and the model (subscription, freemium or paid coaching), and measures AI cost per user. [E13, E31]"),
+    ("ask", "Our ask: technology partners, industry partners, a wellness partner for our pilot, a clinical advisor and an incubator."),
+    ("p", "Later we will also need a doctor to review content, the partner's nutritionist and data-protection counsel. [E20]"),
     ("p", "Questions we would value your view on:"),
     ("ul", [
         "Is follow-through, not advice, the real gap for the people you know?",
         "What would you need to see before offering an AI coach to employees or members?",
         "Who would pay if a pilot worked: the person, the employer or the wellness partner?",
     ]),
-    ("p", "Team: Kesavan Varatharajan (product build) and Mayilz (business analysis and planning). [Names and roles to confirm.] "
-          "Contact: [presenter name and verified contact to be added before submission]."),
+    ("p", f"Team: {TEAM_LINE}. Contact: {T.CONTACT.replace('   |   ', ', ')}. [Placeholders until confirmed.]"),
 ]
 
 

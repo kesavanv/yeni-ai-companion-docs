@@ -2,7 +2,7 @@
 
 Layer A: reusable rules for every YENI deck (pitch, ecosystem, status, demo, partnership, board). It holds no event facts and no brand values. Identity is in `YENI_BRAND_GUIDELINES.md`. Each event's purpose, audience and storyline are in its `DECK_BRIEF.md`.
 
-Version 1.1, 2026-12-10. Status: working draft, not reviewed by the team. Rule numbers are stable: a retired rule keeps its number with a pointer, and new rules are added at the end of their section's range (43 onward). Change log at the end.
+Version 1.3, 2026-12-10. Status: working draft, not reviewed by the team. Rule numbers are stable: a retired rule keeps its number with a pointer, and new rules are added at the end of their section's range (43 onward). Change log at the end.
 
 ## How to read the rules
 
@@ -26,6 +26,10 @@ Version 1.1, 2026-12-10. Status: working draft, not reviewed by the team. Rule n
 45\. **[D]** Profile the real room. List each audience group, what it listens for and what it must take away. Serve the group whose decision the ask needs, with one narrative the others can follow.
 
 46\. **[D]** Show, do not only describe. Include at least one real product visual (labelled under rule 35) and one concrete human moment, such as a scenario or persona, labelled as illustrative.
+
+52\. **[D]** One repeatable idea. Every deck has one line the audience can repeat afterwards: true, specific to this product, and ideally a contrast with what people expect. Put it on the first slide and come back to it at the end. Test it by asking a listener what they remember; until a real listener has been asked, say it is untested (rule 29).
+
+53\. **[D]** Follow the organiser's format. When the organiser publishes a story flow, template, timing table or checklist, use its sections and order, and check the deck against its checklist in the QA report. The format overrides rule 44's slide counts and the section 7 table. Where it asks for something the evidence register cannot support (projections, market size, a funding amount, traction), keep the section and fill it honestly: state the stage, say what will produce the answer, and use placeholders marked "to confirm" for figures only the team can give. Never drop a required section or invent content to fill it (rules 23, 34).
 
 10. *Retired in v1.1* (commentary, not a rule). Decks still must not copy another firm's colours or template (see rule 31).
 
@@ -132,4 +136,6 @@ Version 1.1, 2026-12-10. Status: working draft, not reviewed by the team. Rule n
 | Version | Date | Change |
 | --- | --- | --- |
 | 1.0 | 2026-12-09 | First version, from the master playbook v1.2 and the repo |
+| 1.3 | 2026-12-10 | Added rule 53 (follow the organiser's format). The Ignite Innovation guide set 11 sections for a 3-minute pitch, against rule 44's 3 to 4 slides, and asked for financials and a funding amount that the register cannot support |
+| 1.2 | 2026-12-10 | Added rule 52 (one repeatable idea). The v2 pitch followed every rule and was still forgettable: the rules guarded against overclaiming but never asked for a memorable idea |
 | 1.1 | 2026-12-10 | Added rules 43 to 51 (confirm the event, slides per slot, profile the room, show a person and the product, honest not apologetic, spoken script and rehearsal, hard-question answers, venue readiness, proportionality) and a lightning-pitch row in section 7. Rule 17 now keeps internal evidence IDs off live slides. Retired 10, merged 16 into 29 and 20 into 24, moved 28 and 41 to section 9. Build process updated. Self-review after the 3-minute event slot exposed gaps |
